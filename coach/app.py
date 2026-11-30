@@ -38,7 +38,7 @@ with col1:
     </h1>
 
     <p class="hero-subtitle">
-    Helping healthcare leaders Using Data, Evidence, Evaluation and AI to Make Better Healthcare Decisions.
+    Helping healthcare leaders use data, evidence, evaluation and AI to make better healthcare decisions.
     </p>
 
     <p class="hero-tagline">
