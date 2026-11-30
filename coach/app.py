@@ -129,7 +129,7 @@ challenge_questions = {
         "What assumptions should we understand before relying on a model or forecast?"
     ],
 
-    "Demand & Capacity": [
+   "Pathways, Demand & Flow": [
         "We are trying to understand demand, capacity and flow across a pathway.",
         "Why is the waiting list growing even though activity has increased?",
         "Where is the main bottleneck in the pathway?",
