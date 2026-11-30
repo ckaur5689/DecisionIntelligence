@@ -14,6 +14,16 @@ def load_modules():
     modules = data["modules"]
     return modules
 
+def load_challenges():
+    current_file = Path(__file__)
+    coach_folder = current_file.parent
+    repo_root = coach_folder.parent
+    metadata_file = repo_root / "metadata" / "challenges.yml"
+
+    with open(metadata_file, "r", encoding="utf-8") as file:
+        data = yaml.safe_load(file)
+
+    return data["challenges"]
 
 def recommend_modules(user_text):
     modules = load_modules()
