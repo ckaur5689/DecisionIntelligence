@@ -207,7 +207,7 @@ modules:
   - id: module14
     title: Pathways, Demand & Flow
     pathway: Systems
-    module_url: "https://ckaur5689.github.io/DecisionIntelligence/modules/14-Designing-Better-Helathcare-Pathways.html"
+    module_url: "https://ckaur5689.github.io/DecisionIntelligence/modules/14-Designing-Better-Healthcare-Pathways.html"
     keywords: [pathway, bottlenecks, design, logic models, integrated, redesign, variation, organisation]
     questions:
       - What question is our evaluation trying to answer?
