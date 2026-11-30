@@ -205,9 +205,9 @@ modules:
       - Do we understand the pathway behind the data well enough to interpret it safely?
 
   - id: module14
-    title: Designing Better Healthcare Pathways
+    title: Pathways, Demand & Flow
     pathway: Systems
-    module_url: "https://ckaur5689.github.io/DecisionIntelligence/modules/13-Data-Quality-Assurance-Trustworthy-Data.html"
+    module_url: "https://ckaur5689.github.io/DecisionIntelligence/modules/14-Designing-Better-Helathcare-Pathways.html"
     keywords: [pathway, bottlenecks, design, logic models, integrated, redesign, variation, organisation]
     questions:
       - What question is our evaluation trying to answer?
