@@ -2,7 +2,7 @@ import streamlit as st
 from pathlib import Path
 from styles import load_css
 from components import module_card
-from modules import load_modules, recommend_modules
+from modules import load_modules, recommend_modules, load_challenges
 
 # ------------------------------------------------------
 # Page configuration
