@@ -202,9 +202,9 @@ modules:
       - How mature are the underlying data processes?
       - Is there a clear source of truth for key reference data?
       - Could poor-quality data propagate through the analysis and lead to a poor decision?
-      - Do we understand the pathway behind the data well enough to interpret it safely?"
+      - Do we understand the pathway behind the data well enough to interpret it safely?
 
-- id: module14
+  - id: module14
     title: Designing Better Healthcare Pathways
     pathway: Systems
     module_url: "https://ckaur5689.github.io/DecisionIntelligence/modules/13-Data-Quality-Assurance-Trustworthy-Data.html"
